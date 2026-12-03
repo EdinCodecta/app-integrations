@@ -34,7 +34,7 @@ mapi -X PATCH /api/connectors/<id> \
   -H "X-Mobius-Connector-Generation: <generation>" \
   -H "Content-Type: application/json" -d '{"enabled": false}'
 
-# Re-check health (also refreshes tools and the cost estimate)
+# Re-check health (also refreshes tools and the size estimate)
 mapi -X POST /api/connectors/<id>/refresh \
   -H "X-Mobius-Connector-Generation: <generation>"
 
@@ -52,10 +52,10 @@ mapi -X POST /api/connectors \
   conversation.
 - **Removing an integration is destructive** — confirm in the partner's own
   words first. Disabling is safe and reversible; prefer it when unsure.
-- **Read the cost signal before recommending.** `est_tokens` estimates the
-  tool-schema size. One runtime (Codex) pays roughly that many tokens EVERY
-  message while the integration is enabled; Claude defers loading. A
-  large-catalog integration left enabled is a recurring cost even when unused.
+- **Read the size signal before recommending.** `est_tokens` estimates, in
+  tokens, the integration's full tool schemas (names, descriptions, input
+  schemas). It does not measure usage or per-message cost. With tool search,
+  a turn can load a subset rather than the whole catalog.
 - **Health states:** `status: "error"` means the last check definitively
   failed (bad key, rejected, gone) — the integration is withheld from turns
   until a successful check (open its card and press Check again); it cannot be enabled while unhealthy. A row

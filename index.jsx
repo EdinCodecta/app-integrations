@@ -41,14 +41,14 @@ function displayEndpoint(value) {
   }
 }
 
-// Same-count catalogs differ severalfold in schema size, and one runtime pays
-// that cost on every message — show the estimate, not just the count.
-function costLabel(estTokens) {
-  if (!estTokens) return ''
+// est_tokens approximates the size of the integration's full tool schemas
+// (names, descriptions, input schemas). Same-count catalogs differ severalfold,
+// so show the size, not just the count.
+function schemaTokens(estTokens) {
   const value = estTokens >= 1000
     ? `${(estTokens / 1000).toFixed(estTokens >= 10000 ? 0 : 1)}k`
     : String(estTokens)
-  return `~${value} tokens/message`
+  return `~${value}`
 }
 
 // A Google Cloud connection uses the link-and-code Google sign-in, not the
@@ -214,7 +214,7 @@ function ListScreen({ ctx }) {
                       {healthText(connection)}
                     </span>
                     {' · '}{connection.tool_count} tool{connection.tool_count === 1 ? '' : 's'}
-                    {connection.est_tokens ? ` · ${costLabel(connection.est_tokens)}` : ''}
+                    {connection.est_tokens ? ` · ${schemaTokens(connection.est_tokens)} schema tokens` : ''}
                   </span>
                 </span>
               </button>
@@ -323,8 +323,8 @@ function DetailScreen({ ctx }) {
           </div>
           {connection.est_tokens > 0 && (
             <div className="cx-kv-row">
-              <span className="cx-kv-key">Cost</span>
-              <span className="cx-kv-value">{costLabel(connection.est_tokens)}</span>
+              <span className="cx-kv-key">Schema size</span>
+              <span className="cx-kv-value">{schemaTokens(connection.est_tokens)} tokens</span>
             </div>
           )}
           {connection.auth_kind === 'oauth' ? (

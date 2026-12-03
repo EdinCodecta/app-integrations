@@ -2,7 +2,7 @@
 
 The management surface for Möbius's owner-managed MCP integrations: add a
 remote MCP service once and both agent runtimes can use it in the owner's
-own chats — with live health, honest per-message cost, and a curated
+own chats — with live health, tool-schema size estimates, and a curated
 suggestions catalog built from providers' published endpoints.
 
 The platform keeps what an app structurally cannot hold: API-key custody
@@ -13,10 +13,10 @@ permission — it manages rows without ever holding what they protect.
 
 ## What it does
 
-- **List** every integration with health, tool count, and an estimated
-  tool-schema cost per message (one runtime pays that cost on every message
-  while a connection is enabled; the other defers loading).
-- **Detail view** per integration: tools, cost, last-check outcome. Opening a
+- **List** every integration with health, tool count, and the estimated
+  size of its tool definitions in tokens. This is a catalog size estimate,
+  not a charge per message.
+- **Detail view** per integration: tools, schema size, last-check outcome. Opening a
   card refreshes its status quietly in the background; a failing integration
   gets an explicit "Check again" as its recovery action.
 - **Add** by address, optionally with a static API key entered in the form
