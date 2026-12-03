@@ -2,7 +2,7 @@
   "id": "integrations",
   "name": "Integrations",
   "version": "0.5.0",
-  "description": "Give your agents new tools through MCP integrations — with live health, honest per-message cost, and curated suggestions.",
+  "description": "Give your agents new tools through MCP integrations — with live health, tool-schema size estimates, and curated suggestions.",
   "author": "mobius-os",
   "license": "MIT",
   "homepage": "https://github.com/mobius-os/app-integrations",

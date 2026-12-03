@@ -66,7 +66,7 @@ export const SUGGESTIONS = [
     detail:
       'Gives your agent up-to-date docs and code examples whenever it works '
       + 'with a library — useful in almost every coding conversation.',
-    costNote: 'Small tool catalog (~1.3k tokens/message).',
+    costNote: 'Small tool catalog (~1.3k schema tokens).',
   },
   {
     id: 'deepwiki',
@@ -78,7 +78,7 @@ export const SUGGESTIONS = [
     detail:
       'AI-generated documentation over public repos — your agent can read a '
       + 'project’s wiki and ask questions about unfamiliar codebases.',
-    costNote: 'Tiny tool catalog (~0.4k tokens/message).',
+    costNote: 'Tiny tool catalog (~0.4k schema tokens).',
   },
   {
     id: 'grep-app',
@@ -90,7 +90,7 @@ export const SUGGESTIONS = [
     detail:
       'Sub-second pattern search over public GitHub — how other projects '
       + 'actually use an API, real-world examples on demand.',
-    costNote: 'Tiny tool catalog (~0.7k tokens/message).',
+    costNote: 'Tiny tool catalog (~0.7k schema tokens).',
   },
   {
     id: 'microsoft-learn',
@@ -102,7 +102,7 @@ export const SUGGESTIONS = [
     detail:
       'Search and fetch current Microsoft docs and code samples — the '
       + 'authoritative source when your agent works in that ecosystem.',
-    costNote: 'Small tool catalog (~1.2k tokens/message).',
+    costNote: 'Small tool catalog (~1.2k schema tokens).',
   },
   {
     id: 'huggingface',
@@ -115,7 +115,7 @@ export const SUGGESTIONS = [
     detail:
       'Lets your agent search Hugging Face models, datasets, and papers — '
       + 'handy for ML work and staying current on releases.',
-    costNote: 'Moderate tool catalog (~2.4k tokens/message).',
+    costNote: 'Moderate tool catalog (~2.4k schema tokens).',
   },
   {
     id: 'cloudflare-docs',
@@ -127,7 +127,7 @@ export const SUGGESTIONS = [
     detail:
       'Current reference over Workers, R2, DNS, and Zero Trust — for '
       + 'anything you build or host on Cloudflare.',
-    costNote: 'Tiny tool catalog (~0.4k tokens/message).',
+    costNote: 'Tiny tool catalog (~0.4k schema tokens).',
   },
   {
     id: 'exa',
@@ -140,7 +140,7 @@ export const SUGGESTIONS = [
     detail:
       'Web search built for agents — find pages, code context, and company '
       + 'info with semantic queries rather than keywords.',
-    costNote: 'Small tool catalog (~0.5k tokens/message).',
+    costNote: 'Small tool catalog (~0.5k schema tokens).',
   },
   {
     id: 'tavily',
@@ -166,7 +166,7 @@ export const SUGGESTIONS = [
     detail:
       'Lets your agent fetch pages, crawl sites, and pull structured content '
       + 'from the web — search, screenshots, extraction.',
-    costNote: 'Large tool catalog (~9k tokens/message).',
+    costNote: 'Large tool catalog (~9k schema tokens).',
   },
   {
     id: "aws-knowledge",
@@ -175,7 +175,7 @@ export const SUGGESTIONS = [
     url: "https://knowledge-mcp.global.api.aws",
     tagline: "Official AWS documentation and guidance",
     detail: "Up-to-date AWS docs, code samples, and regional/API availability \u2014 no AWS account needed.",
-    costNote: "Small catalog (~1.9k tokens/message).",
+    costNote: "Small catalog (~1.9k schema tokens).",
   },
   {
     id: "svelte",
@@ -184,7 +184,7 @@ export const SUGGESTIONS = [
     url: "https://mcp.svelte.dev/mcp",
     tagline: "Svelte & SvelteKit docs and code analysis",
     detail: "Current Svelte/SvelteKit documentation for accurate, framework-specific answers.",
-    costNote: "Moderate catalog (~6k tokens/message).",
+    costNote: "Moderate catalog (~6k schema tokens).",
   },
   {
     id: "nuxt",
@@ -193,7 +193,7 @@ export const SUGGESTIONS = [
     url: "https://nuxt.com/mcp",
     tagline: "Official Nuxt documentation",
     detail: "Nuxt guides, docs, and deployment info for building with the framework.",
-    costNote: "Small catalog (~3.5k tokens/message).",
+    costNote: "Small catalog (~3.5k schema tokens).",
   },
   {
     id: "astro",
@@ -202,7 +202,7 @@ export const SUGGESTIONS = [
     url: "https://mcp.docs.astro.build/mcp",
     tagline: "Search the latest Astro documentation",
     detail: "Current Astro framework docs, kept in sync with releases.",
-    costNote: "Tiny catalog (~0.1k tokens/message).",
+    costNote: "Tiny catalog (~0.1k schema tokens).",
   },
   {
     id: "parallel-search",
@@ -211,7 +211,7 @@ export const SUGGESTIONS = [
     url: "https://search.parallel.ai/mcp",
     tagline: "Free real-time web search for agents",
     detail: "Anonymous web search and content extraction tuned for grounding answers; no key needed.",
-    costNote: "Small catalog (~3k tokens/message).",
+    costNote: "Small catalog (~3k schema tokens).",
   },
   {
     id: "perplexity",
@@ -241,10 +241,10 @@ export const SUGGESTIONS = [
     name: "Jina AI",
     url: "https://mcp.jina.ai/v1",
     needsKey: true,
-    keyHint: "Enter a Jina API key. Moderate catalog (~5k tokens/message).",
+    keyHint: "Enter a Jina API key. Moderate catalog (~5k schema tokens).",
     tagline: "Read any URL as clean markdown; web search",
     detail: "Jina Reader (URL\u2192markdown), plus web and academic search for feeding content to your agent.",
-    costNote: "Enter a Jina API key. Moderate catalog (~5k tokens/message).",
+    costNote: "Enter a Jina API key. Moderate catalog (~5k schema tokens).",
   },
   {
     id: "wolfram",
